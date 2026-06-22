@@ -1,0 +1,801 @@
+User,Movie,Rating
+Nandini Sharma,Titanic,1
+Ira Shah,Joker,2
+Ishaan Trivedi,Avatar,1
+Sakshi Gupta,Frozen,5
+Priya Sharma,Shutter Island,4
+Aditya Mehta,The Dark Knight,1
+Pooja Kapoor,The Matrix,5
+Muskan Bansal,The Dark Knight,5
+Neha Yadav,Coco,5
+Simran Kaur,The Matrix,4
+Ayush Saxena,Joker,1
+Gaurav Singh,The Lion King,2
+Aman Verma,Black Panther,3
+Nisha Jain,Avatar,2
+Gaurav Singh,The Martian,1
+Priya Sharma,Doctor Strange,1
+Harsh Vyas,Top Gun: Maverick,3
+Muskan Bansal,Joker,1
+Varun Deshpande,Thor,5
+Diya Verma,Oppenheimer,4
+Priya Sharma,Deadpool,3
+Nandini Sharma,The Prestige,3
+Jiya Doshi,Iron Man,1
+Aditya Mehta,Finding Nemo,2
+Shreya Rao,Gladiator,1
+Ishaan Trivedi,Top Gun: Maverick,1
+Manav Modi,Joker,4
+Nandini Sharma,Jurassic Park,3
+Rahul Kumar,Gravity,3
+Pooja Kapoor,Finding Nemo,3
+Aman Verma,Oppenheimer,1
+Muskan Bansal,Toy Story,2
+Dhruv Dave,Frozen,2
+Rahul Kumar,Thor,4
+Nisha Jain,Oppenheimer,5
+Ishaan Trivedi,Finding Nemo,3
+Shreya Rao,Up,1
+Ishaan Trivedi,Jurassic Park,1
+Karan Chawla,Doctor Strange,3
+Rohan Joshi,Iron Man,5
+Bhavya Patel,The Martian,2
+Vivek Tiwari,Captain America: Civil War,4
+Vivek Tiwari,Thor,2
+Sanjay Rao,Avatar,2
+Ira Shah,Deadpool,5
+Sanjay Rao,Frozen,5
+Devansh Pandey,Dune,5
+Reyansh Agarwal,Gravity,2
+Sneha Gupta,Spider-Man: No Way Home,4
+Priya Sharma,Up,1
+Diya Verma,Avatar,2
+Sakshi Gupta,Black Panther,5
+Rohan Joshi,Doctor Strange,4
+Muskan Bansal,Thor,5
+Sanjay Rao,Deadpool,1
+Sakshi Gupta,Frozen,1
+Sakshi Gupta,Dune,5
+Gaurav Singh,Joker,3
+Diya Verma,Gladiator,4
+Rahul Kumar,Thor,1
+Varun Deshpande,Dune,3
+Khushi Arora,Up,2
+Khushi Arora,Oppenheimer,1
+Nandini Sharma,Gladiator,5
+Muskan Bansal,Iron Man,2
+Aditi Kulkarni,Up,2
+Dhruv Dave,Up,5
+Aarav Patel,The Prestige,3
+Mihir Patel,The Dark Knight,1
+Aditi Kulkarni,Dune,3
+Meera Iyer,Inception,2
+Jiya Doshi,Interstellar,1
+Varun Deshpande,Captain America: Civil War,1
+Gaurav Singh,Deadpool,2
+Sneha Gupta,Finding Nemo,4
+Nirav Patel,Avengers: Endgame,3
+Tanya Mehra,Top Gun: Maverick,5
+Devansh Pandey,Iron Man,5
+Gaurav Singh,Frozen,2
+Bhavya Patel,Gladiator,4
+Ankit Jain,Toy Story,3
+Riya Mishra,Dune,5
+Riya Mishra,Titanic,2
+Ishaan Trivedi,Interstellar,3
+Vivaan Shah,Shutter Island,5
+Ishaan Trivedi,Shutter Island,2
+Aarav Patel,Interstellar,1
+Ishaan Trivedi,Interstellar,1
+Tanvi Bhatt,Interstellar,5
+Meera Iyer,Joker,4
+Pooja Kapoor,Deadpool,2
+Varun Deshpande,Oppenheimer,5
+Jiya Doshi,Captain America: Civil War,2
+Parth Shah,The Lion King,4
+Neha Yadav,Titanic,1
+Ankit Jain,Black Panther,3
+Devansh Pandey,Black Panther,4
+Varun Deshpande,Inception,1
+Krishna Desai,Doctor Strange,3
+Ananya Patel,The Matrix,2
+Neha Yadav,Deadpool,4
+Sneha Gupta,Black Panther,2
+Nisha Jain,Thor,2
+Rohan Joshi,Thor,5
+Ananya Patel,Inception,5
+Aarav Patel,Interstellar,2
+Rahul Kumar,Black Panther,4
+Parth Shah,Iron Man,4
+Krishna Desai,Avengers: Endgame,4
+Aarav Patel,Doctor Strange,3
+Om Thakkar,Gladiator,4
+Aman Verma,Frozen,5
+Ankit Jain,Coco,4
+Kavya Singh,Iron Man,3
+Pooja Kapoor,Inception,5
+Ira Shah,Deadpool,1
+Ira Shah,The Martian,1
+Krishna Desai,Shutter Island,4
+Khushi Arora,Oppenheimer,5
+Rahul Kumar,Inception,5
+Priya Sharma,Top Gun: Maverick,2
+Rohan Joshi,The Prestige,1
+Sakshi Gupta,Top Gun: Maverick,2
+Reyansh Agarwal,Titanic,5
+Meera Iyer,Shutter Island,5
+Aditya Mehta,The Prestige,1
+Simran Kaur,Finding Nemo,5
+Jiya Doshi,Spider-Man: No Way Home,3
+Sanjay Rao,Iron Man,3
+Meera Iyer,Joker,4
+Sneha Gupta,Finding Nemo,3
+Om Thakkar,The Martian,1
+Aarav Patel,Thor,5
+Jiya Doshi,Titanic,1
+Dhruv Dave,Iron Man,5
+Sanjay Rao,Avatar,3
+Rohan Joshi,Dune,2
+Aditi Kulkarni,Gladiator,2
+Riya Mishra,Jurassic Park,5
+Bhavya Patel,Gladiator,5
+Vivek Tiwari,Spider-Man: No Way Home,1
+Ankit Jain,Jurassic Park,5
+Ritika Soni,Oppenheimer,1
+Sneha Gupta,Joker,1
+Ananya Patel,Frozen,5
+Kavya Singh,Joker,3
+Muskan Bansal,Iron Man,3
+Pooja Kapoor,Finding Nemo,3
+Khushi Arora,Captain America: Civil War,3
+Krishna Desai,Interstellar,4
+Nisha Jain,Inception,1
+Tanvi Bhatt,Up,2
+Nandini Sharma,Joker,2
+Ira Shah,Thor,5
+Bhavya Patel,Black Panther,5
+Aarav Patel,Titanic,1
+Aman Verma,Dune,2
+Dhruv Dave,Inception,3
+Ayush Saxena,Deadpool,2
+Devansh Pandey,Avatar,1
+Ritika Soni,Gravity,1
+Harsh Vyas,Iron Man,2
+Ankit Jain,Titanic,3
+Shreya Rao,Deadpool,4
+Raj Mehta,Frozen,2
+Meera Iyer,Top Gun: Maverick,2
+Arjun Nair,Dune,4
+Vivaan Shah,Avengers: Endgame,3
+Simran Kaur,The Lion King,2
+Nisha Jain,Avengers: Endgame,1
+Manav Modi,Top Gun: Maverick,1
+Parth Shah,The Matrix,2
+Om Thakkar,Gravity,3
+Ishaan Trivedi,The Matrix,1
+Ankit Jain,Iron Man,4
+Tanvi Bhatt,Joker,1
+Shreya Rao,Joker,3
+Vivek Tiwari,Spider-Man: No Way Home,4
+Sakshi Gupta,Jurassic Park,5
+Tanvi Bhatt,The Dark Knight,1
+Sanjay Rao,Avengers: Endgame,5
+Sanjay Rao,Inception,1
+Muskan Bansal,Black Panther,3
+Varun Deshpande,The Lion King,3
+Devansh Pandey,The Prestige,5
+Diya Verma,Doctor Strange,5
+Neha Yadav,Joker,1
+Bhavya Patel,Black Panther,1
+Tanya Mehra,Oppenheimer,5
+Sakshi Gupta,Frozen,2
+Aditi Kulkarni,Black Panther,1
+Ankit Jain,Oppenheimer,3
+Raj Mehta,The Martian,1
+Varun Deshpande,Dune,3
+Khushi Arora,Gladiator,4
+Karan Chawla,Doctor Strange,3
+Nirav Patel,Avatar,2
+Simran Kaur,Finding Nemo,4
+Sakshi Gupta,Frozen,2
+Raj Mehta,Shutter Island,3
+Reyansh Agarwal,Deadpool,1
+Ritika Soni,Gladiator,2
+Devansh Pandey,The Lion King,5
+Muskan Bansal,Toy Story,3
+Om Thakkar,Thor,4
+Sakshi Gupta,Iron Man,5
+Parth Shah,The Lion King,2
+Ankit Jain,Interstellar,3
+Khushi Arora,Finding Nemo,5
+Tanvi Bhatt,Interstellar,2
+Sakshi Gupta,Gladiator,2
+Neha Yadav,Avatar,1
+Aditya Mehta,The Matrix,4
+Raj Mehta,Top Gun: Maverick,1
+Om Thakkar,Black Panther,5
+Neha Yadav,Coco,4
+Mihir Patel,Doctor Strange,2
+Kavya Singh,Toy Story,1
+Gaurav Singh,Top Gun: Maverick,1
+Shreya Rao,Black Panther,2
+Arjun Nair,The Lion King,5
+Om Thakkar,Inception,5
+Meera Iyer,Oppenheimer,1
+Om Thakkar,Avatar,4
+Ankit Jain,Spider-Man: No Way Home,5
+Muskan Bansal,The Martian,4
+Raj Mehta,Jurassic Park,5
+Devansh Pandey,Jurassic Park,5
+Riya Mishra,Dune,2
+Ira Shah,Top Gun: Maverick,4
+Riya Mishra,Joker,2
+Nandini Sharma,Joker,5
+Mihir Patel,Toy Story,2
+Nisha Jain,Thor,1
+Bhavya Patel,Gladiator,2
+Nisha Jain,The Martian,3
+Dhruv Dave,Interstellar,2
+Kavya Singh,The Matrix,4
+Aman Verma,Avatar,2
+Rohan Joshi,Black Panther,4
+Tanvi Bhatt,Deadpool,4
+Simran Kaur,Inception,2
+Simran Kaur,Doctor Strange,5
+Aman Verma,The Dark Knight,5
+Manav Modi,Captain America: Civil War,1
+Harsh Vyas,Gladiator,4
+Simran Kaur,Deadpool,5
+Muskan Bansal,Dune,2
+Mihir Patel,The Matrix,3
+Devansh Pandey,Captain America: Civil War,1
+Manav Modi,The Martian,4
+Varun Deshpande,Avengers: Endgame,4
+Sneha Gupta,The Prestige,5
+Vivaan Shah,Oppenheimer,4
+Ayush Saxena,Shutter Island,1
+Priya Sharma,Toy Story,4
+Sneha Gupta,Top Gun: Maverick,4
+Arjun Nair,Inception,3
+Manav Modi,The Martian,2
+Om Thakkar,The Martian,3
+Gaurav Singh,Dune,4
+Nisha Jain,Up,4
+Sanjay Rao,Jurassic Park,1
+Parth Shah,The Dark Knight,5
+Krishna Desai,Gravity,2
+Vivek Tiwari,Interstellar,1
+Gaurav Singh,The Dark Knight,2
+Neha Yadav,Jurassic Park,1
+Raj Mehta,Avatar,2
+Sneha Gupta,Captain America: Civil War,1
+Jiya Doshi,Iron Man,4
+Aman Verma,Joker,3
+Rahul Kumar,The Prestige,5
+Ira Shah,Coco,1
+Shreya Rao,Jurassic Park,2
+Ritika Soni,Titanic,5
+Vivaan Shah,Oppenheimer,3
+Jiya Doshi,Finding Nemo,4
+Reyansh Agarwal,Coco,2
+Rohan Joshi,Shutter Island,2
+Ananya Patel,Coco,3
+Sakshi Gupta,The Prestige,1
+Jiya Doshi,The Lion King,1
+Harsh Vyas,Deadpool,4
+Ankit Jain,Gravity,1
+Khushi Arora,Toy Story,3
+Aarav Patel,Top Gun: Maverick,4
+Mihir Patel,Titanic,4
+Aditi Kulkarni,Toy Story,4
+Bhavya Patel,Avatar,4
+Arjun Nair,Frozen,5
+Vivek Tiwari,Joker,5
+Dhruv Dave,Up,4
+Om Thakkar,Black Panther,5
+Nisha Jain,The Martian,2
+Priya Sharma,Joker,4
+Meera Iyer,Up,4
+Jiya Doshi,The Prestige,4
+Tanvi Bhatt,The Dark Knight,4
+Karan Chawla,Avengers: Endgame,4
+Pooja Kapoor,Gravity,3
+Tanvi Bhatt,Joker,5
+Aman Verma,Dune,3
+Nirav Patel,The Dark Knight,5
+Neha Yadav,Interstellar,2
+Varun Deshpande,Black Panther,4
+Nirav Patel,Up,2
+Aman Verma,Captain America: Civil War,4
+Riya Mishra,The Lion King,1
+Priya Sharma,Gladiator,2
+Reyansh Agarwal,Coco,2
+Ritika Soni,Finding Nemo,5
+Aditi Kulkarni,Captain America: Civil War,5
+Tanya Mehra,Gravity,4
+Ira Shah,Deadpool,3
+Harsh Vyas,Coco,4
+Nisha Jain,Gladiator,3
+Ishaan Trivedi,Titanic,2
+Karan Chawla,Titanic,5
+Gaurav Singh,Coco,2
+Neha Yadav,Iron Man,4
+Nisha Jain,Frozen,5
+Gaurav Singh,Spider-Man: No Way Home,5
+Yash Malhotra,Titanic,2
+Yash Malhotra,The Matrix,3
+Arjun Nair,Gladiator,1
+Bhavya Patel,Deadpool,2
+Nisha Jain,Inception,1
+Nirav Patel,Gladiator,2
+Nandini Sharma,Top Gun: Maverick,4
+Ananya Patel,Top Gun: Maverick,1
+Jiya Doshi,Gladiator,4
+Parth Shah,Thor,3
+Arjun Nair,Inception,3
+Parth Shah,Titanic,1
+Reyansh Agarwal,Captain America: Civil War,1
+Jiya Doshi,Toy Story,1
+Kavya Singh,Avatar,5
+Ritika Soni,Interstellar,2
+Diya Verma,Deadpool,4
+Muskan Bansal,The Prestige,5
+Ishaan Trivedi,Up,5
+Manav Modi,Thor,4
+Ritika Soni,Top Gun: Maverick,5
+Devansh Pandey,Gladiator,5
+Raj Mehta,Inception,5
+Ira Shah,Titanic,2
+Nandini Sharma,Iron Man,3
+Ankit Jain,Interstellar,2
+Meera Iyer,Avengers: Endgame,5
+Rohan Joshi,Avengers: Endgame,1
+Simran Kaur,Thor,5
+Parth Shah,Gladiator,1
+Ishaan Trivedi,Gladiator,3
+Aman Verma,Top Gun: Maverick,4
+Rohan Joshi,Finding Nemo,2
+Sanjay Rao,The Lion King,5
+Ankit Jain,The Lion King,2
+Devansh Pandey,Titanic,5
+Ishaan Trivedi,Toy Story,2
+Nisha Jain,Jurassic Park,2
+Rohan Joshi,Inception,2
+Ritika Soni,The Prestige,5
+Yash Malhotra,Thor,1
+Om Thakkar,Coco,3
+Aman Verma,Doctor Strange,3
+Khushi Arora,Deadpool,4
+Riya Mishra,Interstellar,5
+Aditya Mehta,Dune,4
+Ira Shah,The Martian,5
+Sanjay Rao,The Dark Knight,1
+Ishaan Trivedi,Finding Nemo,5
+Ayush Saxena,The Dark Knight,3
+Jiya Doshi,Inception,2
+Parth Shah,Spider-Man: No Way Home,4
+Nisha Jain,Avengers: Endgame,5
+Devansh Pandey,Toy Story,4
+Priya Sharma,Captain America: Civil War,3
+Simran Kaur,The Martian,3
+Ankit Jain,Titanic,2
+Tanvi Bhatt,Black Panther,4
+Yash Malhotra,Finding Nemo,4
+Gaurav Singh,Deadpool,1
+Om Thakkar,Interstellar,3
+Sanjay Rao,The Martian,1
+Shreya Rao,Doctor Strange,5
+Aarav Patel,Finding Nemo,5
+Om Thakkar,Black Panther,1
+Neha Yadav,Spider-Man: No Way Home,3
+Raj Mehta,Up,4
+Nandini Sharma,Thor,1
+Pooja Kapoor,Joker,5
+Sneha Gupta,Oppenheimer,3
+Riya Mishra,Dune,4
+Diya Verma,The Dark Knight,5
+Meera Iyer,Coco,2
+Ritika Soni,Deadpool,1
+Nirav Patel,Black Panther,1
+Ishaan Trivedi,Jurassic Park,1
+Om Thakkar,Titanic,2
+Mihir Patel,Oppenheimer,3
+Khushi Arora,Coco,3
+Simran Kaur,Jurassic Park,4
+Parth Shah,The Matrix,4
+Nirav Patel,Avatar,4
+Neha Yadav,Oppenheimer,5
+Khushi Arora,Frozen,2
+Rohan Joshi,Joker,4
+Tanvi Bhatt,Oppenheimer,5
+Nisha Jain,Jurassic Park,1
+Yash Malhotra,Frozen,3
+Ayush Saxena,Shutter Island,4
+Kavya Singh,Thor,5
+Parth Shah,Gravity,3
+Nirav Patel,Up,5
+Manav Modi,Thor,3
+Neha Yadav,Coco,2
+Jiya Doshi,Doctor Strange,2
+Shreya Rao,Black Panther,1
+Karan Chawla,Frozen,4
+Bhavya Patel,Oppenheimer,4
+Manav Modi,Finding Nemo,2
+Mihir Patel,Inception,2
+Khushi Arora,Shutter Island,3
+Ananya Patel,Top Gun: Maverick,4
+Ananya Patel,Spider-Man: No Way Home,4
+Aarav Patel,Frozen,2
+Simran Kaur,Top Gun: Maverick,2
+Rohan Joshi,Captain America: Civil War,3
+Tanvi Bhatt,The Prestige,4
+Vivek Tiwari,Interstellar,3
+Sakshi Gupta,Top Gun: Maverick,5
+Manav Modi,The Martian,4
+Dhruv Dave,Inception,5
+Rohan Joshi,The Matrix,3
+Ishaan Trivedi,Frozen,1
+Devansh Pandey,Titanic,1
+Riya Mishra,Avengers: Endgame,3
+Vivaan Shah,Inception,3
+Krishna Desai,Gladiator,3
+Aditi Kulkarni,Black Panther,2
+Meera Iyer,Spider-Man: No Way Home,4
+Jiya Doshi,Finding Nemo,2
+Rahul Kumar,Avengers: Endgame,1
+Raj Mehta,Top Gun: Maverick,4
+Raj Mehta,Finding Nemo,2
+Mihir Patel,Oppenheimer,5
+Kavya Singh,The Matrix,4
+Nandini Sharma,Joker,4
+Sanjay Rao,Finding Nemo,1
+Om Thakkar,Dune,3
+Sakshi Gupta,Deadpool,2
+Rohan Joshi,Thor,3
+Ayush Saxena,Gladiator,4
+Aman Verma,Joker,4
+Ritika Soni,Iron Man,4
+Parth Shah,Titanic,2
+Manav Modi,Shutter Island,3
+Jiya Doshi,Gladiator,3
+Vivaan Shah,Jurassic Park,4
+Nisha Jain,The Dark Knight,5
+Sakshi Gupta,Up,1
+Muskan Bansal,Frozen,4
+Yash Malhotra,Up,2
+Muskan Bansal,The Lion King,3
+Ishaan Trivedi,Toy Story,2
+Raj Mehta,Joker,2
+Nandini Sharma,Titanic,1
+Ritika Soni,The Lion King,4
+Aditya Mehta,Shutter Island,3
+Varun Deshpande,Avatar,1
+Yash Malhotra,The Martian,4
+Arjun Nair,Iron Man,2
+Dhruv Dave,Dune,3
+Tanya Mehra,Spider-Man: No Way Home,3
+Rahul Kumar,Joker,4
+Yash Malhotra,Frozen,3
+Diya Verma,Thor,1
+Kavya Singh,Up,2
+Sakshi Gupta,Frozen,4
+Nirav Patel,Gravity,1
+Reyansh Agarwal,The Dark Knight,3
+Dhruv Dave,Titanic,4
+Aditi Kulkarni,Finding Nemo,3
+Ayush Saxena,Doctor Strange,3
+Ananya Patel,Finding Nemo,2
+Parth Shah,The Dark Knight,5
+Nirav Patel,The Martian,5
+Ishaan Trivedi,Toy Story,1
+Nandini Sharma,Jurassic Park,4
+Aman Verma,Gladiator,4
+Diya Verma,Avatar,1
+Aditya Mehta,Gladiator,4
+Diya Verma,Titanic,2
+Dhruv Dave,Avatar,4
+Om Thakkar,Gravity,5
+Simran Kaur,Shutter Island,2
+Simran Kaur,Toy Story,1
+Mihir Patel,The Prestige,4
+Nisha Jain,Inception,3
+Pooja Kapoor,Thor,4
+Meera Iyer,Top Gun: Maverick,3
+Ananya Patel,Finding Nemo,3
+Dhruv Dave,Dune,3
+Krishna Desai,Doctor Strange,3
+Neha Yadav,Titanic,4
+Priya Sharma,Finding Nemo,2
+Vivek Tiwari,Toy Story,5
+Vivaan Shah,Inception,3
+Meera Iyer,Avatar,5
+Pooja Kapoor,Interstellar,5
+Pooja Kapoor,Shutter Island,2
+Ishaan Trivedi,The Martian,2
+Muskan Bansal,The Dark Knight,3
+Kavya Singh,Avatar,5
+Sanjay Rao,The Lion King,2
+Diya Verma,Finding Nemo,1
+Sneha Gupta,The Dark Knight,3
+Meera Iyer,Shutter Island,3
+Vivaan Shah,Avengers: Endgame,3
+Krishna Desai,Avatar,4
+Tanya Mehra,Titanic,1
+Parth Shah,Thor,3
+Khushi Arora,Shutter Island,1
+Riya Mishra,Spider-Man: No Way Home,2
+Raj Mehta,Inception,5
+Ritika Soni,Thor,1
+Krishna Desai,Captain America: Civil War,4
+Devansh Pandey,Finding Nemo,1
+Mihir Patel,Coco,4
+Rohan Joshi,Dune,1
+Karan Chawla,The Prestige,2
+Rohan Joshi,Avatar,3
+Raj Mehta,Toy Story,5
+Nirav Patel,Coco,3
+Manav Modi,The Prestige,5
+Yash Malhotra,Thor,5
+Muskan Bansal,Black Panther,1
+Aman Verma,Titanic,5
+Varun Deshpande,Top Gun: Maverick,2
+Devansh Pandey,Thor,2
+Simran Kaur,The Martian,4
+Reyansh Agarwal,Black Panther,1
+Karan Chawla,Black Panther,3
+Ankit Jain,Joker,3
+Kavya Singh,Finding Nemo,4
+Rohan Joshi,Interstellar,1
+Priya Sharma,Black Panther,1
+Ira Shah,Frozen,3
+Sneha Gupta,Deadpool,1
+Ayush Saxena,Deadpool,5
+Tanvi Bhatt,Finding Nemo,1
+Simran Kaur,Gravity,4
+Varun Deshpande,Inception,3
+Muskan Bansal,Gladiator,3
+Ananya Patel,Shutter Island,5
+Pooja Kapoor,Avatar,4
+Ishaan Trivedi,Top Gun: Maverick,1
+Harsh Vyas,Top Gun: Maverick,5
+Aditi Kulkarni,Titanic,3
+Jiya Doshi,The Matrix,4
+Nirav Patel,Up,5
+Raj Mehta,Finding Nemo,5
+Vivaan Shah,The Prestige,3
+Vivaan Shah,Avengers: Endgame,3
+Aman Verma,Up,3
+Tanvi Bhatt,Gravity,1
+Arjun Nair,Top Gun: Maverick,2
+Jiya Doshi,Finding Nemo,4
+Rohan Joshi,Avatar,1
+Priya Sharma,Frozen,5
+Pooja Kapoor,Doctor Strange,4
+Om Thakkar,The Martian,2
+Aditi Kulkarni,Gladiator,3
+Shreya Rao,Shutter Island,5
+Priya Sharma,Dune,1
+Kavya Singh,Avengers: Endgame,5
+Krishna Desai,Finding Nemo,1
+Nisha Jain,Thor,4
+Mihir Patel,The Prestige,4
+Simran Kaur,Joker,2
+Gaurav Singh,Spider-Man: No Way Home,1
+Harsh Vyas,Black Panther,1
+Yash Malhotra,Finding Nemo,5
+Mihir Patel,Spider-Man: No Way Home,3
+Aditya Mehta,The Matrix,4
+Muskan Bansal,Inception,1
+Pooja Kapoor,Gladiator,2
+Shreya Rao,Avatar,3
+Yash Malhotra,The Martian,1
+Aarav Patel,Captain America: Civil War,4
+Arjun Nair,Avatar,4
+Dhruv Dave,Coco,2
+Khushi Arora,Deadpool,3
+Rohan Joshi,Doctor Strange,1
+Devansh Pandey,The Dark Knight,4
+Rohan Joshi,Top Gun: Maverick,3
+Jiya Doshi,Black Panther,5
+Reyansh Agarwal,Coco,4
+Yash Malhotra,Titanic,4
+Vivaan Shah,The Martian,2
+Raj Mehta,Thor,3
+Priya Sharma,Black Panther,1
+Meera Iyer,Black Panther,5
+Reyansh Agarwal,Spider-Man: No Way Home,1
+Reyansh Agarwal,Top Gun: Maverick,3
+Ira Shah,The Martian,2
+Tanvi Bhatt,Up,2
+Rohan Joshi,Spider-Man: No Way Home,1
+Tanya Mehra,Spider-Man: No Way Home,2
+Shreya Rao,Gravity,3
+Varun Deshpande,Jurassic Park,2
+Meera Iyer,Titanic,2
+Sanjay Rao,Iron Man,2
+Muskan Bansal,Avatar,1
+Arjun Nair,Up,4
+Om Thakkar,Up,5
+Gaurav Singh,Shutter Island,4
+Sakshi Gupta,Oppenheimer,5
+Vivek Tiwari,Toy Story,5
+Karan Chawla,Top Gun: Maverick,3
+Kavya Singh,Thor,1
+Parth Shah,Thor,3
+Nisha Jain,Shutter Island,1
+Harsh Vyas,Spider-Man: No Way Home,1
+Ritika Soni,Thor,4
+Aditya Mehta,Inception,3
+Yash Malhotra,Interstellar,1
+Raj Mehta,The Prestige,5
+Manav Modi,Thor,5
+Nirav Patel,The Lion King,1
+Riya Mishra,Oppenheimer,5
+Vivek Tiwari,Iron Man,3
+Muskan Bansal,Captain America: Civil War,5
+Kavya Singh,Inception,4
+Ananya Patel,The Lion King,3
+Bhavya Patel,Interstellar,5
+Vivek Tiwari,Avengers: Endgame,1
+Meera Iyer,Coco,4
+Riya Mishra,Spider-Man: No Way Home,5
+Raj Mehta,Avengers: Endgame,3
+Aditi Kulkarni,Oppenheimer,3
+Manav Modi,Black Panther,3
+Sakshi Gupta,The Prestige,1
+Nandini Sharma,Toy Story,3
+Rohan Joshi,The Martian,1
+Nirav Patel,Finding Nemo,4
+Yash Malhotra,Joker,5
+Kavya Singh,The Martian,1
+Ayush Saxena,Finding Nemo,2
+Harsh Vyas,Gladiator,4
+Sneha Gupta,The Prestige,1
+Ritika Soni,Deadpool,4
+Vivek Tiwari,The Lion King,3
+Sneha Gupta,Finding Nemo,5
+Priya Sharma,Toy Story,4
+Khushi Arora,Gravity,1
+Aditi Kulkarni,Gladiator,2
+Pooja Kapoor,The Martian,4
+Neha Yadav,The Matrix,2
+Kavya Singh,Interstellar,3
+Ananya Patel,Spider-Man: No Way Home,5
+Ira Shah,Dune,5
+Aditya Mehta,Finding Nemo,3
+Shreya Rao,The Prestige,2
+Muskan Bansal,Doctor Strange,2
+Rahul Kumar,Avengers: Endgame,5
+Rahul Kumar,Frozen,4
+Aditya Mehta,Black Panther,3
+Sakshi Gupta,Frozen,2
+Riya Mishra,The Prestige,3
+Gaurav Singh,Frozen,4
+Ishaan Trivedi,Deadpool,2
+Ritika Soni,The Lion King,4
+Neha Yadav,Gravity,5
+Riya Mishra,Thor,3
+Shreya Rao,Doctor Strange,5
+Tanya Mehra,Black Panther,2
+Neha Yadav,The Lion King,5
+Sneha Gupta,Top Gun: Maverick,3
+Krishna Desai,Toy Story,4
+Aditi Kulkarni,Deadpool,1
+Bhavya Patel,Top Gun: Maverick,5
+Diya Verma,Gladiator,1
+Gaurav Singh,Avengers: Endgame,3
+Riya Mishra,Dune,5
+Kavya Singh,Jurassic Park,4
+Priya Sharma,Oppenheimer,2
+Riya Mishra,Dune,3
+Vivaan Shah,Black Panther,1
+Reyansh Agarwal,Spider-Man: No Way Home,3
+Meera Iyer,Doctor Strange,1
+Aditi Kulkarni,The Matrix,1
+Karan Chawla,Oppenheimer,1
+Bhavya Patel,Toy Story,3
+Kavya Singh,Avatar,1
+Yash Malhotra,Oppenheimer,4
+Aman Verma,Jurassic Park,2
+Gaurav Singh,Coco,4
+Riya Mishra,The Prestige,1
+Priya Sharma,The Dark Knight,3
+Pooja Kapoor,Jurassic Park,2
+Nirav Patel,Frozen,5
+Tanya Mehra,Black Panther,1
+Shreya Rao,Gladiator,2
+Ritika Soni,Titanic,1
+Meera Iyer,Black Panther,5
+Om Thakkar,Interstellar,1
+Mihir Patel,The Prestige,5
+Vivaan Shah,Toy Story,5
+Jiya Doshi,The Matrix,2
+Yash Malhotra,Black Panther,1
+Raj Mehta,Gravity,2
+Jiya Doshi,Black Panther,2
+Ankit Jain,Finding Nemo,1
+Tanya Mehra,Gravity,1
+Tanya Mehra,Deadpool,5
+Khushi Arora,Deadpool,1
+Manav Modi,Top Gun: Maverick,4
+Aditya Mehta,Toy Story,4
+Aditi Kulkarni,Joker,1
+Harsh Vyas,The Lion King,1
+Harsh Vyas,The Matrix,1
+Shreya Rao,Shutter Island,3
+Sneha Gupta,Inception,3
+Dhruv Dave,The Martian,2
+Shreya Rao,Finding Nemo,4
+Aman Verma,Captain America: Civil War,2
+Sneha Gupta,Interstellar,4
+Aditya Mehta,Gladiator,2
+Aditya Mehta,The Lion King,2
+Aditya Mehta,The Martian,3
+Khushi Arora,Doctor Strange,5
+Parth Shah,Joker,1
+Gaurav Singh,Toy Story,2
+Yash Malhotra,Gravity,1
+Vivek Tiwari,The Martian,3
+Diya Verma,The Lion King,3
+Devansh Pandey,Dune,4
+Ira Shah,Thor,4
+Tanvi Bhatt,Avengers: Endgame,4
+Aman Verma,Captain America: Civil War,3
+Tanya Mehra,Joker,1
+Varun Deshpande,Black Panther,1
+Devansh Pandey,The Prestige,2
+Dhruv Dave,Gladiator,3
+Ananya Patel,Interstellar,3
+Ankit Jain,Gladiator,3
+Riya Mishra,The Prestige,4
+Rahul Kumar,Coco,4
+Harsh Vyas,Thor,1
+Varun Deshpande,Top Gun: Maverick,3
+Raj Mehta,Black Panther,3
+Nandini Sharma,The Lion King,1
+Rohan Joshi,Finding Nemo,4
+Aditi Kulkarni,Spider-Man: No Way Home,2
+Vivaan Shah,Avatar,5
+Sakshi Gupta,The Lion King,4
+Aditya Mehta,Avatar,1
+Meera Iyer,Up,3
+Aditi Kulkarni,Doctor Strange,5
+Aditya Mehta,The Prestige,2
+Sakshi Gupta,Thor,3
+Aditi Kulkarni,Thor,1
+Jiya Doshi,Avatar,5
+Aditi Kulkarni,Doctor Strange,3
+Vivek Tiwari,Joker,2
+Diya Verma,The Dark Knight,2
+Mihir Patel,Spider-Man: No Way Home,4
+Nirav Patel,Titanic,3
+Shreya Rao,Joker,4
+Pooja Kapoor,The Prestige,3
+Aman Verma,Oppenheimer,4
+Neha Yadav,Titanic,2
+Rohan Joshi,Thor,2
+Bhavya Patel,Thor,1
+Sakshi Gupta,Top Gun: Maverick,3
+Ankit Jain,Gravity,1
+Nirav Patel,Deadpool,3
+Ritika Soni,Top Gun: Maverick,2
+Bhavya Patel,Coco,2
+Aditi Kulkarni,Spider-Man: No Way Home,2
+Diya Verma,Iron Man,2
+Meera Iyer,The Lion King,4
+Vivaan Shah,Gravity,5
+Jiya Doshi,Gravity,4
+Nirav Patel,Avatar,5
+Priya Sharma,Interstellar,3
+Reyansh Agarwal,Coco,4
+Tanya Mehra,Black Panther,4
+Jiya Doshi,Interstellar,2
+Karan Chawla,Toy Story,1
+Riya Mishra,Thor,5
+Harsh Vyas,Avatar,5
+Nandini Sharma,Shutter Island,2
+Shreya Rao,Avatar,4
+Khushi Arora,Oppenheimer,1
+Diya Verma,Spider-Man: No Way Home,2
+Ritika Soni,Avengers: Endgame,2
+Karan Chawla,Oppenheimer,2
